@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Marcellus", Georgia, "Times New Roman", serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+/* Full Hardware Accelerated GPU Performance for Budget Devices */
+*, *::before, *::after {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+#root, #app-root, canvas, .gpu-accelerated {
+  transform: translateZ(0);
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+  perspective: 1000px;
+}
+
+/* Gorgeous Deep-Green Wallpaper Background with Custom Image */
+.bg-japanese-garden {
+  background-color: #0b1e14;
+  background-image: url('./assets/fon.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Custom scrollbars for a cleaner, cozy experience */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(120, 53, 15, 0.05);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(120, 53, 15, 0.2);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 53, 15, 0.4);
+}
+
+/* Yandex Games Rule 1.10.2: No browser scrollbar or swipe-to-refresh */
+html, body {
+  background-color: #0b1e14;
+  overflow: hidden;
+  overscroll-behavior: none;
+  -webkit-overflow-scrolling: touch;
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  touch-action: manipulation;
+}
+
+img {
+  -webkit-user-drag: none;
+  user-drag: none;
+}
